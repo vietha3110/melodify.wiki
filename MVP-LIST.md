@@ -10,7 +10,7 @@
 
 ## SONG 
 - CREATE: Upload a song. 
-- READ: View song and play song. 
+- READ: View song. 
 - DELETE: Delete song.
 
 ## Like
