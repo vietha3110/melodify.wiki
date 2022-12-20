@@ -1,0 +1,1 @@
+![DatabaseSchema](https://live.staticflickr.com/65535/52574737281_68aae55814_h.jpg)
