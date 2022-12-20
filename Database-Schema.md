@@ -1,1 +1,1 @@
-![DatabaseSchema](https://live.staticflickr.com/65535/52574737281_68aae55814_h.jpg)
+![DatabaseSchema](https://live.staticflickr.com/65535/52575283913_66933623b2_b.jpg)
