@@ -15,7 +15,7 @@
 
 ## Like
 - CREATE: User like song(s). 
-- READ: User can see number of like for a song. 
+- READ: User can see their like for a song. 
 - DELETE: User can remove like. 
 
 ## Playbacks control
