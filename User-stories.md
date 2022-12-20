@@ -65,7 +65,40 @@
 
 
 ### DELETE Playlist(s): 
-* As a logged in user, I want to be able to remove the playlist that I don't like: 
+* As a logged in user, I want to be able to remove the playlist that I don't like
+
+## Song 
+
+### CREATE - UPLOAD A SONG 
+* As a logged in user, I want to be able to upload a song. 
+  * When I'm on the '' page
+    * I can click "Upload" button and choose the audio file that I want to upload. 
+### READ - PLAY/ VIEW SONGS 
+* As a user, I want to be able to see all the songs on the platform. 
+
+### DELETE - Remove the song(s)
+* As a logged in user, I want to be able to delete the song that were uploaded by me. 
+
+## Playbacks Control 
+
+### PLAY 
+* As a logged in user, I want to be able to play any songs on the platform. 
+
+### PAUSE
+* As a logged in user, I want to be able to pause playback.
+
+### SKIP 
+* As a logged in user, I want to be able to skip a song in the playlist.
+
+### SHUFFLE PLAY
+* As a logged in user, I want to be able to shuffle any playlist to mix up what plays next
+
+## BONUS: 
+### Search 
+### Recommendation
+
+
+
 
 
 
