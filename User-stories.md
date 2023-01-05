@@ -83,13 +83,10 @@
 * As a logged in user, I want to be able to play any songs on the platform. 
 
 ### PAUSE
-* As a logged in user, I want to be able to pause playback.
+* As a logged in user, I want to be able to pause .
 
-### SKIP 
-* As a logged in user, I want to be able to skip a song in the playlist.
-
-### SHUFFLE PLAY
-* As a logged in user, I want to be able to shuffle any playlist to mix up what plays next
+### Adjust volume 
+* As a user, I want to be able to adjust volume/ mute
 
 ## BONUS: 
 ### Search 
