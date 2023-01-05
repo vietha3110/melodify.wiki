@@ -10,16 +10,19 @@
 
 ## SONG 
 - CREATE: Upload a song. 
-- READ: View song. 
+- READ: View song/ Play song. 
 - DELETE: Delete song.
+
+
+## Player
+- Play, Pause, and shuffle songs in playlist. 
+- Adjust volume & mute
 
 ## Like
 - CREATE: User like song(s). 
 - READ: User can see their like for a song. 
 - DELETE: User can remove like. 
 
-## Playbacks control
-- Play, Pause, Skip, and shuffle songs in playlist. 
 
 ## Bonus features: 
 - Search by song/ artist/ genre
